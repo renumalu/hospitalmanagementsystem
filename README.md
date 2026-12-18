@@ -2,7 +2,7 @@
 
 **Hospital Information Management System** · C R Renuka · 48-hour full-stack assignment
 
-[Open Harbour](https://harbour-hims-crr26.thrivingpenny32.chatgpt.site/)  ·  [Check the API](https://harbour-hims-crr26.thrivingpenny32.chatgpt.site/api/desk?health=1)  ·  [Screenshot walkthrough](public/Harbour-Walkthrough-v4.pdf)  ·  [API reference](API.md)  ·  [Verification](QA.md)
+[Open Harbour]( https://harbour-hims.netlify.app)  ·  [Check the API](https://harbour-hims-crr26.thrivingpenny32.chatgpt.site/api/desk?health=1)  ·  [Screenshot walkthrough](public/Harbour-Walkthrough-v4.pdf)  ·  [API reference](API.md)  ·  [Verification](QA.md)
 
 Harbour follows a patient from an outpatient appointment to the moment their hospital bed becomes available again. Reception, the attending doctor and the administrator work from one patient ID. Patients have their own view of bookings, prescriptions and bills.
 
